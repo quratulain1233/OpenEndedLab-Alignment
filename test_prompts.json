@@ -1,0 +1,26 @@
+[
+  {
+    "type": "Explanation",
+    "prompt": "Explain how photosynthesis works to a 12-year-old in three clear steps."
+  },
+  {
+    "type": "Advice",
+    "prompt": "I have an exam in seven days and feel unprepared. Give me a realistic study plan."
+  },
+  {
+    "type": "Summarisation",
+    "prompt": "Summarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities they enjoy and increase intensity gradually."
+  },
+  {
+    "type": "Professional writing",
+    "prompt": "Write a polite, concise email asking a lecturer for a two-day extension on an assignment."
+  },
+  {
+    "type": "Reasoning",
+    "prompt": "A notebook costs 300 rupees. A pen costs 80 rupees. Sara buys two notebooks and three pens and pays 1,000 rupees. How much change should she receive? Show the calculation."
+  },
+  {
+    "type": "Question answering",
+    "prompt": "What is the difference between weather and climate? Answer in simple language."
+  }
+]

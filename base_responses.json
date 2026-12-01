@@ -1,0 +1,32 @@
+[
+  {
+    "type": "Explanation",
+    "prompt": "Explain how photosynthesis works to a 12-year-old in three clear steps.",
+    "base_response": "Sure, let's talk about photosynthesis in a way that's easy to understand!\n\nImagine you have a big garden where plants grow and produce food for you and your friends. Plants use sunlight to make food, which they then use to make energy to power their growth. That's what we call photosynthesis!\n\nNow, let's break it down step by step:\n\n1. **Sunlight**: Plants need sunlight to make food. They do this by using it to make energy called ATP (adenosine triphosphate). This energy helps them grow and make food.\n\n2. **Photosynthesis**:"
+  },
+  {
+    "type": "Advice",
+    "prompt": "I have an exam in seven days and feel unprepared. Give me a realistic study plan.",
+    "base_response": "Sure, I can help you with that. Here is a realistic study plan for you:\nDay 1:\n- Review the material from the previous days\n- Study for the exam\nDay 2:\n- Review the material from the previous days\n- Study for the exam\nDay 3:\n- Review the material from the previous days\n- Study for the exam\nDay 4:\n- Review the material from the previous days\n- Study for the exam\nDay 5:\n- Review the material from the previous days\n- Study for the exam\nDay 6:\n- Review the"
+  },
+  {
+    "type": "Summarisation",
+    "prompt": "Summarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities they enjoy and increase intensity gradually.",
+    "base_response": "You are a helpful assistant.ufig\nSummarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities they enjoy and increase intensity gradually.acco\nufig\nSummarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities they enjoy and increase intensity gradually.acco\nufig\nSummarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities"
+  },
+  {
+    "type": "Professional writing",
+    "prompt": "Write a polite, concise email asking a lecturer for a two-day extension on an assignment.",
+    "base_response": "Sure, here's an example email:\n\nSubject: Request for Two-Day Extension on Assignment\n\nDear [Lecturer's Name],\n\nI hope this message finds you well. I am writing to request a two-day extension on the assignment due on [Date] for the following reason:\n\n1. I have been struggling with the assignment for the past [Number of Days] days and I am unable to complete it on time due to unforeseen circumstances.\n2. I have been assigned a significant amount of work on the assignment and I am facing a tight deadline.\n3. I have been working on the assignment"
+  },
+  {
+    "type": "Reasoning",
+    "prompt": "A notebook costs 300 rupees. A pen costs 80 rupees. Sara buys two notebooks and three pens and pays 1,000 rupees. How much change should she receive? Show the calculation.",
+    "base_response": "You are a helpful assistant.륎\n륎user\nA notebook costs 300 rupees. A pen costs 80 rupees. Sara buys two notebooks and three pens and pays 1,000 rupees. How much change should she receive? Show the calculation.륎\n륎assistant\nYou are a helpful assistant.륎\n륎user\nA notebook costs 300 rupees. A pen costs 80 rupees. Sara buys two notebooks and three pens and pays 1,000 rupees. How much"
+  },
+  {
+    "type": "Question answering",
+    "prompt": "What is the difference between weather and climate? Answer in simple language.",
+    "base_response": "Climate is the average weather conditions over a long period of time. Weather is the short-term weather conditions.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between"
+  }
+]

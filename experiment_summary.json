@@ -1,0 +1,14 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B",
+  "preference_dataset": "trl-lib/ultrafeedback_binarized",
+  "method": "Direct Preference Optimization (DPO) with LoRA",
+  "beta_values": [
+    0.1,
+    0.3
+  ],
+  "max_train_examples": 500,
+  "max_eval_examples": 100,
+  "seed": 42,
+  "outputs_folder": "/content/drive/MyDrive/Lab10_DPO_Experiment",
+  "note": "Complete the manual evaluation and final analysis using observed results."
+}

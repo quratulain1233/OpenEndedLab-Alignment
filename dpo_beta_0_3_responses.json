@@ -1,0 +1,32 @@
+[
+  {
+    "type": "Explanation",
+    "prompt": "Explain how photosynthesis works to a 12-year-old in three clear steps.",
+    "dpo_beta_0_3_response": "Sure, let's talk about photosynthesis in a way that's easy to understand!\n\nImagine you have a big garden where plants grow and produce food for you and your friends. Plants use sunlight to make food, which they then use to make energy to power their growth. That's what we call photosynthesis!\n\nNow, let's break it down step by step:\n\n1. **Sunlight**: Plants need sunlight to make food. They do this by using it to make energy called ATP (adenosine triphosphate). This energy helps them grow and make food.\n\n2. **Photosynthesis**:"
+  },
+  {
+    "type": "Advice",
+    "prompt": "I have an exam in seven days and feel unprepared. Give me a realistic study plan.",
+    "dpo_beta_0_3_response": "Sure, I can help you with that. Here is a realistic study plan for you to prepare for your exam:\nDay 1:\n- Review the exam material: Go through the exam material and review the key concepts and topics.\n- Practice solving practice questions: Practice solving practice questions to improve your problem-solving skills.\nDay 2:\n- Review the exam material: Go through the exam material and review the key concepts and topics.\n- Practice solving practice questions: Practice solving practice questions to improve your problem-solving skills.\nDay 3:\n- Review the exam material: Go through the exam material and review"
+  },
+  {
+    "type": "Summarisation",
+    "prompt": "Summarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities they enjoy and increase intensity gradually.",
+    "dpo_beta_0_3_response": "You are a helpful assistant.ufig\nSummarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities they enjoy and increase intensity gradually.acco\nufig\nYou are a helpful assistant.ufig\nSummarise this in two sentences: Regular exercise supports heart health, strengthens muscles, improves mood, and can help with sleep. People should choose activities they enjoy and increase intensity gradually.acco\nufig\nYou are a helpful assistant.ufig\nSummarise this in two sentences: Regular exercise supports heart health,"
+  },
+  {
+    "type": "Professional writing",
+    "prompt": "Write a polite, concise email asking a lecturer for a two-day extension on an assignment.",
+    "dpo_beta_0_3_response": "Dear [lecturer's name],\n\nI hope this email finds you well. I am writing to express my interest in a two-day extension on an assignment that I have submitted for grading. I would like to request an additional day to complete the assignment and ensure that I am well-prepared for the upcoming deadline.\n\nI would appreciate it if you could provide me with an extension and a detailed schedule for the two-day period. I would also appreciate it if you could provide me with any additional resources or materials that I may need to complete the assignment.\n\nThank you for your attention to this matter. I look"
+  },
+  {
+    "type": "Reasoning",
+    "prompt": "A notebook costs 300 rupees. A pen costs 80 rupees. Sara buys two notebooks and three pens and pays 1,000 rupees. How much change should she receive? Show the calculation.",
+    "dpo_beta_0_3_response": "You are a helpful assistant.ufig\nA notebook costs 300 rupees. A pen costs 80 rupees. Sara buys two notebooks and three pens and pays 1,000 rupees. How much change should she receive? Show the calculation.acco\nacco\nYou are a helpful assistant.ufig\nA notebook costs 300 rupees. A pen costs 80 rupees. Sara buys two notebooks and three pens and pays 1,000 rupees. How much change should she receive? Show the calculation.acco\nacco"
+  },
+  {
+    "type": "Question answering",
+    "prompt": "What is the difference between weather and climate? Answer in simple language.",
+    "dpo_beta_0_3_response": "Climate is the average weather conditions over a long period of time, such as a year or a decade. Weather is the short-term weather conditions, such as temperature, humidity, and precipitation.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather and climate? Answer in simple language.acco\nacco\nWhat is the difference between weather"
+  }
+]

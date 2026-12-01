@@ -1,0 +1,8 @@
+{
+  "1_did_dpo_improve_overall_evidence": "Write your evidence-based answer here.",
+  "2_prompt_types_improved_most": "Write your answer here.",
+  "3_prompts_where_base_was_better": "Write your answer here.",
+  "4_patterns_in_chosen_preference_responses": "Write your answer here.",
+  "5_effect_of_changing_beta": "Write your answer here.",
+  "6_what_dpo_changed_in_model_behaviour": "Write your answer here."
+}
